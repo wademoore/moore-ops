@@ -415,6 +415,31 @@ A calendar flag football game with no matching row in
 Schedule Gap" (`digest/flags.js`). It is untraced whether that alert reaches
 the email, or can win the wall's featured slot. Added 2026-10-27.
 
+### Record the 757swim Holiday Intrasquad as an official-counted exception to the in-house rule
+
+Decided by Wade in conversation on 2026-12-20, not a pre-existing convention:
+Ophelia's four swims from the 2026-12-19 757swim Holiday Intrasquad (SCY,
+hand-entered from Meet Mobile screenshots, merged in PR #181) are treated as
+official. The moore-ops-updater skill's rule of 2026-09-15 still says in-house
+results count toward personal bests but not toward qualifying standards or champs
+targets; this meet is an exception to it, for this meet only.
+
+The swims carry no `unofficial` marker in `data/swim-results.json`,
+`data/pb-records.json` or `data/swim-annotations.json`; the only trace is the
+row `note` ("counted as official per Wade 2026-12-20") and the PR description.
+Nothing in code reads `unofficial` (`digest/priorBest.js` does not), so no
+guard changed behaviour. Open follow-ups:
+
+- The skill's in-house rule has no place that names this exception. Decide
+  whether the skill states it or the rows' notes stay the only record.
+- The comment at `digest/athleticsParser.js` lines 78-86 says the Sep 12 PB
+  entries carry the marker. `pb-records.json` no longer holds any `unofficial`
+  entry, because the Dec 19 swims superseded them. The Sep 12 rows in
+  `swim-results.json` and `swim-annotations.json` still carry it.
+- The 50y Backstroke drop (1.81) is against an unofficial prior swim (69.08,
+  Sep 12); against the best official time (69.23, Jan 11, 2026) it is 1.96.
+- A later official results file for the meet replaces these hand-entered rows.
+
 ---
 
 ## Needs Wade's decision
