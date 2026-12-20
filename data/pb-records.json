@@ -45,20 +45,19 @@
   "meet": "8 and Under Southeastern"
  },
  "Ophelia|25y Breaststroke|SCY": {
-  "seconds": 32.57,
-  "date": "2026-10-18",
-  "meet": "Catch 'Em All Series #2"
+  "seconds": 29.71,
+  "date": "2026-12-19",
+  "meet": "757swim Holiday Intrasquad"
  },
  "Ophelia|50y Backstroke|SCY": {
-  "seconds": 69.08,
-  "date": "2026-09-12",
-  "meet": "757swim Season KickOff",
-  "unofficial": true
+  "seconds": 67.27,
+  "date": "2026-12-19",
+  "meet": "757swim Holiday Intrasquad"
  },
  "Ophelia|50y Freestyle|SCY": {
-  "seconds": 61.94,
-  "date": "2026-11-08",
-  "meet": "Catch 'Em All Series #3"
+  "seconds": 60.86,
+  "date": "2026-12-19",
+  "meet": "757swim Holiday Intrasquad"
  },
  "Myles|50m Freestyle|SCM": {
   "seconds": 59.02,
@@ -81,8 +80,8 @@
   "meet": "WT vs WF"
  },
  "Ophelia|25y Butterfly|SCY": {
-  "seconds": 33.93,
-  "date": "2026-11-08",
-  "meet": "Catch 'Em All Series #3"
+  "seconds": 32.25,
+  "date": "2026-12-19",
+  "meet": "757swim Holiday Intrasquad"
  }
 }
