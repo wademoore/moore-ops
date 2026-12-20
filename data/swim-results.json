@@ -2080,12 +2080,11 @@
   "seconds": 60.86,
   "teamPoints": null,
   "place": 42,
-  "unofficial": true,
   "pb": true,
   "dq": false,
   "relay": false,
   "age": 8,
-  "note": "unofficial 757 intrasquad; down from 61.94 (Nov 8, 2026, Catch 'Em All Series #3)"
+  "note": "757 intrasquad, counted as official per Wade 2026-12-20; down from 61.94 (Nov 8, 2026, Catch 'Em All Series #3)"
  },
  {
   "swimmer": "Ophelia",
@@ -2098,12 +2097,11 @@
   "seconds": 29.71,
   "teamPoints": null,
   "place": 6,
-  "unofficial": true,
   "pb": true,
   "dq": false,
   "relay": false,
   "age": 8,
-  "note": "unofficial 757 intrasquad; down from 32.57 (Oct 18, 2026, Catch 'Em All Series #2)"
+  "note": "757 intrasquad, counted as official per Wade 2026-12-20; down from 32.57 (Oct 18, 2026, Catch 'Em All Series #2)"
  },
  {
   "swimmer": "Ophelia",
@@ -2116,12 +2114,11 @@
   "seconds": 67.27,
   "teamPoints": null,
   "place": 41,
-  "unofficial": true,
   "pb": true,
   "dq": false,
   "relay": false,
   "age": 8,
-  "note": "unofficial 757 intrasquad; down from 69.08 (Sep 12, 2026, unofficial 757 intrasquad); best official 50y Backstroke is 69.23 (Jan 11, 2026, Splash and Dash)"
+  "note": "757 intrasquad, counted as official per Wade 2026-12-20; down from 69.08 (Sep 12, 2026, unofficial 757 intrasquad); best official 50y Backstroke is 69.23 (Jan 11, 2026, Splash and Dash)"
  },
  {
   "swimmer": "Ophelia",
@@ -2134,11 +2131,10 @@
   "seconds": 32.25,
   "teamPoints": null,
   "place": 10,
-  "unofficial": true,
   "pb": true,
   "dq": false,
   "relay": false,
   "age": 8,
-  "note": "unofficial 757 intrasquad; down from 33.93 (Nov 8, 2026, Catch 'Em All Series #3)"
+  "note": "757 intrasquad, counted as official per Wade 2026-12-20; down from 33.93 (Nov 8, 2026, Catch 'Em All Series #3)"
  }
 ]
